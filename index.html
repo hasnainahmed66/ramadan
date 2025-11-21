@@ -1,0 +1,56 @@
+<!doctype html>
+<html lang="ur" dir="rtl">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Ramadan Countdown</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="wrap">
+    <div class="card" id="card">
+      <canvas id="confetti" class="confetti"></canvas>
+
+      <div class="header">
+        <div class="title">
+          <div class="crescent"></div>
+          <div>
+            <h1>Ramadan Countdown</h1>
+            <p class="lead">Ramadan ki amad tak din, haftay, mahine aur seconds ka exact countdown.</p>
+          </div>
+        </div>
+
+        <div class="controls">
+          <label for="ramadanDate">Ramadan Date Select Karein:</label>
+          <input id="ramadanDate" type="date">
+          <button id="setBtn">Set</button>
+        </div>
+      </div>
+
+      <div class="center">
+        <div class="meta">
+          <small id="targetLabel">Target: Not Set</small>
+          <small id="localNow"></small>
+        </div>
+
+        <div class="countdown">
+          <div class="tile"><div class="num" id="months">--</div><div class="label">Mahine</div></div>
+          <div class="tile"><div class="num" id="weeks">--</div><div class="label">Weeks</div></div>
+          <div class="tile"><div class="num" id="days">--</div><div class="label">Din</div></div>
+          <div class="tile"><div class="num" id="hours">--</div><div class="label">Hours</div></div>
+          <div class="tile"><div class="num" id="minutes">--</div><div class="label">Minutes</div></div>
+        </div>
+
+        <div class="seconds">Seconds: <span id="seconds">--</span></div>
+
+        <div id="mubarakWrap" class="mubarakWrap">
+          <div class="mubarak">رمضان مبارک</div>
+          <div class="subtle">Allah aap par apni rehmat nazil farmaye.</div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>
